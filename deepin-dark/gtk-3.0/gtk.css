@@ -4213,6 +4213,22 @@ headerbar button.titlebutton.maximize:active,
 .titlebar .button.titlebutton.maximize:active {
     background-image: -gtk-scaled(url("assets/titlebutton-maximize-active-dark.png"), url("assets/titlebutton-maximize-active-dark@2x.png"));
 }
+.maximized headerbar button.titlebutton.maximize,
+.maximized .titlebar .button.titlebutton.maximize {
+    background-image: -gtk-scaled(url("assets/unmaximize_normal-dark.png"), url("assets/unmaximize_normal-dark@2x.png"));
+}
+.maximized headerbar button.titlebutton.maximize:backdrop,
+.maximized .titlebar .button.titlebutton.maximize:backdrop {
+    background-image: -gtk-scaled(url("assets/unmaximize-normal-backdrop-dark.png"), url("assets/unmaximize-normal-backdrop-dark@2x.png"));
+}
+.maximized headerbar button.titlebutton.maximize:hover,
+.maximized .titlebar .button.titlebutton.maximize:hover {
+    background-image: -gtk-scaled(url("assets/unmaximize_hover-dark.png"), url("assets/unmaximize_hover-dark@2x.png"));
+}
+.maximized headerbar button.titlebutton.maximize:active,
+.maximized .titlebar .button.titlebutton.maximize:active {
+    background-image: -gtk-scaled(url("assets/unmaximize_press-dark.png"), url("assets/unmaximize_press-dark@2x.png"));
+}
 headerbar button.titlebutton.minimize,
 .titlebar .button.titlebutton.minimize {
     background-image: -gtk-scaled(url("assets/titlebutton-minimize-dark.png"), url("assets/titlebutton-minimize-dark@2x.png"));
