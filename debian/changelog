@@ -1,3 +1,13 @@
+deepin-gtk-theme (26.12.30) unstable; urgency=medium
+
+  * chore: Sync by
+    https://github.com/linuxdeepin/.github/commit/88706fa723e3771211cb07
+    81d3d97fd4a6cd2a68
+  * fix(gtk3): keep window buttons full size on default title bars
+  * fix(gtk3): show the restore icon on maximized windows
+
+ -- Zhao Fangxun <zhaofangxun@uniontech.com>  Wed, 30 Dec 2026 11:17:41 +0800
+
 deepin-gtk-theme (25.3.7) unstable; urgency=medium
 
   * chore: update gtk theme
